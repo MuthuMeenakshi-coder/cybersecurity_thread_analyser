@@ -18,7 +18,7 @@ The project is designed to run in **Jupyter / Google Colab** and also supports a
 ## 📂 Project Structure
 ├── README.md
 ├── requirements.txt
-├── finalieee.ipynb                   # or notebook.ipynb — main script that trains/loads models and runs Gradio                   
+├── final_ieee.py                  # or notebook.ipynb — main script that trains/loads models and runs Gradio                   
 │          
 ├── datasets/
 │   ├── phishing_site_urls.csv 
